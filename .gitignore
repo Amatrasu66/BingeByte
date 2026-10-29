@@ -32,10 +32,6 @@ yarn-error.log*
 
 # local env files (exclude secrets from git)
 .env*.local
-.env
-.env.development
-.env.test
-.env.production
 !.env.example
 
 # vercel
@@ -50,3 +46,4 @@ next-env.d.ts
 
 # customizations
 .agents
+config.bat
